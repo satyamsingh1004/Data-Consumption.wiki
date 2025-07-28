@@ -1,0 +1,1 @@
+*  Fueled by **semantic modeling** and modern **knowledge graph** capabilities, analytics empower organizations to unlock deeper insights, make better decisions, and drive innovation. 
